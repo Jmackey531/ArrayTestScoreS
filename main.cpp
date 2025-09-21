@@ -2,6 +2,8 @@
 #include <array>
 #include <iomanip>
 
+using namespace std;
+
 const int len = 10;
 
 int calculate_total(const array<int, len> scores);
@@ -27,15 +29,15 @@ int main(){
 
 	}
 	int total = calculate_total(scores);
-	cout << "\nScore Count: " + score_count;
-	cout << "\nScore Total: " + total << endl;
+	cout << "\nScore Count: " << score_count;
+	cout << "\nScore Total: " <<  total << endl;
 
 }
 
 int calculate_total(const array<int, len> scores){
 	int total = 0;
 	for (int score : scores){
-		total += scores
-	{
+		total += score;
+	}
 	return total;
 }
